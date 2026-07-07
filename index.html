@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arex | Portfolio</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #0b0f19;
+            color: #e2e8f0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .card {
+            background: #111827;
+            border: 1px solid #1f2937;
+            border-radius: 16px;
+            width: 100%;
+            max-width: 480px;
+            padding: 30px;
+            text-align: center;
+            box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.3);
+        }
+
+        /* Avatar Pengganti Muka */
+        .avatar-placeholder {
+            width: 100px;
+            height: 100px;
+            background: linear-gradient(135deg, #10b981, #3b82f6);
+            border-radius: 50%;
+            margin: 0 auto 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 2.5rem;
+            font-weight: bold;
+            color: white;
+            box-shadow: 0 0 20px rgba(16, 185, 129, 0.3);
+        }
+
+        h1 {
+            font-size: 1.8rem;
+            color: #f3f4f6;
+            margin-bottom: 5px;
+        }
+
+        .status {
+            font-size: 0.9rem;
+            color: #10b981;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 15px;
+        }
+
+        .bio {
+            color: #9ca3af;
+            font-size: 0.95rem;
+            line-height: 1.5;
+            margin-bottom: 25px;
+        }
+
+        .section-title {
+            text-align: left;
+            font-size: 1rem;
+            color: #9ca3af;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 10px;
+            border-bottom: 1px solid #1f2937;
+            padding-bottom: 5px;
+        }
+
+        .list-container {
+            margin-bottom: 25px;
+            text-align: left;
+        }
+
+        .list-item {
+            display: flex;
+            align-items: center;
+            background: #1f2937;
+            padding: 12px 15px;
+            border-radius: 8px;
+            margin-bottom: 8px;
+            font-size: 0.95rem;
+        }
+
+        /* Styling Logo Sekolah Asli */
+        .logo-sekolah-asli {
+            width: 40px; /* Sedikit lebih besar biar jelas */
+            height: auto;
+            margin-right: 15px;
+            flex-shrink: 0;
+        }
+
+        .list-item .icon {
+            margin-right: 12px;
+            font-size: 1.2rem;
+            width: 35px;
+            text-align: center;
+        }
+
+        .btn {
+            display: block;
+            background: #10b981;
+            color: white;
+            text-decoration: none;
+            padding: 12px;
+            border-radius: 8px;
+            font-weight: 600;
+            transition: background 0.2s;
+        }
+
+        .btn:hover {
+            background: #059669;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <div class="avatar-placeholder">A</div>
+        
+        <h1>Arex</h1>
+        <div class="status">Student & Tech Enthusiast</div>
+        <p class="bio">Suka ngulik kode dan bikin eksperimen web di waktu luang. Masih belajar biar bisa jadi full-stack developer masa depan.</p>
+
+        <div class="section-title">Pendidikan</div>
+        <div class="list-container">
+            <div class="list-item">
+                <!-- LOGO SEKOLAH ASLI -->
+                <!-- Pastikan file logo-sekolah.png ada di folder yang sama -->
+                <img src="logo-sekolah.png" alt="Logo SD Islam Makarima" class="logo-sekolah-asli">
+                <span>SD Islam Makarima</span>
+            </div>
+        </div>
+
+        <div class="section-title">Prestasi & Olimpiade</div>
+        <div class="list-container">
+            <div class="list-item">
+                <span class="icon">🥈</span>
+                <span>Peraih Medali Perak IPA - Mentari Science Competition (MSC)</span>
+            </div>
+            <div class="list-item">
+                <span class="icon">🥉</span>
+                <span>Peraih Medali Perunggu Bahasa Inggris - POSI</span>
+            </div>
+            <div class="list-item">
+                <span class="icon">🏅</span>
+                <span>Finalis & Utusan Resmi Sekolah di Olimpiade Tingkat Nasional</span>
+            </div>
+            <div class="list-item">
+                <span class="icon">🚀</span>
+                <span>Berhasil Deploy Web Pertama dengan Domain .my.id</span>
+            </div>
+        </div>
+
+        <a href="https://github.com" target="_blank" class="btn">Kunjungi GitHub Gw</a>
+    </div>
+
+</body>
+</html>
