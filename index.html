@@ -33,7 +33,6 @@
             box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.3);
         }
 
-        /* Avatar Pengganti Muka */
         .avatar-placeholder {
             width: 100px;
             height: 100px;
@@ -97,19 +96,47 @@
             font-size: 0.95rem;
         }
 
-        /* Styling Logo Sekolah Asli */
         .logo-sekolah-asli {
-            width: 40px; /* Sedikit lebih besar biar jelas */
+            width: 42px;
             height: auto;
             margin-right: 15px;
             flex-shrink: 0;
         }
 
-        .list-item .icon {
-            margin-right: 12px;
-            font-size: 1.2rem;
-            width: 35px;
-            text-align: center;
+        /* --- STYLING BADGE MEDALI KOIN --- */
+        .medal-badge {
+            width: 42px;
+            height: 42px;
+            border-radius: 50%;
+            margin-right: 15px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-weight: 700;
+            font-size: 0.8rem;
+            flex-shrink: 0;
+            box-shadow: inset 0 0 8px rgba(0,0,0,0.2);
+        }
+
+        /* Border tipis & warna koin */
+        .medal-silver { background: #374151; color: #d1d5db; border: 2px solid #4b5563; }
+        .medal-bronze { background: #451a03; color: #fcd34d; border: 2px solid #78350f; }
+        .medal-gold { background: #422006; color: #fef08a; border: 2px solid #854d0e; }
+
+        /* Struktur Teks Bertingkat */
+        .content-text {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .event-name {
+            font-weight: 600;
+            color: #f3f4f6;
+        }
+
+        .award-detail {
+            font-size: 0.85rem;
+            color: #9ca3af;
         }
 
         .btn {
@@ -140,33 +167,45 @@
         <div class="section-title">Pendidikan</div>
         <div class="list-container">
             <div class="list-item">
-                <!-- LOGO SEKOLAH ASLI -->
-                <!-- Pastikan file logo-sekolah.png ada di folder yang sama -->
                 <img src="logo-sekolah.png" alt="Logo SD Islam Makarima" class="logo-sekolah-asli">
-                <span>SD Islam Makarima</span>
+                <div class="content-text">
+                    <span class="event-name">SD Islam Makarima</span>
+                    <span class="award-detail">Pendidikan Dasar</span>
+                </div>
             </div>
         </div>
 
         <div class="section-title">Prestasi & Olimpiade</div>
         <div class="list-container">
+            <!-- Mentari Science Competition -->
             <div class="list-item">
-                <span class="icon">🥈</span>
-                <span>Peraih Medali Perak IPA - Mentari Science Competition (MSC)</span>
+                <div class="medal-badge medal-silver">2nd</div>
+                <div class="content-text">
+                    <span class="event-name">Mentari Science Competition (MSC)</span>
+                    <span class="award-detail">Peraih Medali Perak Bidang IPA</span>
+                </div>
             </div>
+
+            <!-- POSI -->
             <div class="list-item">
-                <span class="icon">🥉</span>
-                <span>Peraih Medali Perunggu Bahasa Inggris - POSI</span>
+                <div class="medal-badge medal-bronze">3rd</div>
+                <div class="content-text">
+                    <span class="event-name">Olimpiade POSI</span>
+                    <span class="award-detail">Peraih Medali Perunggu Bahasa Inggris</span>
+                </div>
             </div>
+
+            <!-- Nasional -->
             <div class="list-item">
-                <span class="icon">🏅</span>
-                <span>Finalis & Utusan Resmi Sekolah di Olimpiade Tingkat Nasional</span>
+                <div class="medal-badge medal-gold">NAT</div>
+                <div class="content-text">
+                    <span class="event-name">Olimpiade Tingkat Nasional</span>
+                    <span class="award-detail">Finalis & Utusan Resmi Sekolah</span>
+                </div>
             </div>
         </div>
-
-        <div style="display: flex; gap: 10px; margin-top: 20px;">
             <a href="https://github.com/itsonlyzenn" target="_blank" class="btn" style="flex: 1; background: #24292e;">GitHub</a>
             <a href="https://wa.me/6282325690257" target="_blank" class="btn" style="flex: 1; background: #25d366;">WhatsApp</a>
-        </div>
     </div>
 
 </body>
