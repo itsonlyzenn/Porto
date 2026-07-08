@@ -13,38 +13,36 @@
         }
 
         body {
-            background-color: #ffffff; /* Default background putih */
+            background-color: #10b981; /* Latar belakang tetep hijau terang */
             color: #1f2937;
-            min-height: 100vh;
             display: flex;
             justify-content: center;
             align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+            overflow-x: hidden;
         }
 
-        /* --- LAYOUT UTAMA --- */
-        .wrapper {
+        /* --- KOTAK CARD UTAMA (BISA LANSKAP) --- */
+        .card {
+            background: #ffffff; /* Isi tengah tetep putih */
+            border: 1px solid #e5e7eb;
+            border-radius: 20px;
             width: 100%;
-            min-height: 100vh;
+            max-width: 450px; /* Lebar default pas di HP */
+            padding: 30px;
+            box-shadow: 0 15px 35px -5px rgba(0, 0, 0, 0.15);
             display: flex;
             flex-direction: column;
-            align-items: center;
-            justify-content: center;
-            padding: 24px;
-            background: #ffffff;
         }
 
+        /* --- SISI PROFIL --- */
         .profile-side {
             text-align: center;
             margin-bottom: 25px;
             width: 100%;
         }
 
-        .content-side {
-            width: 100%;
-            max-width: 440px;
-        }
-
-        /* --- ELEMEN PROFIL --- */
         .avatar-placeholder {
             width: 90px;
             height: 90px;
@@ -79,12 +77,15 @@
             color: #4b5563;
             font-size: 0.95rem;
             line-height: 1.5;
-            max-width: 400px;
-            margin: 0 auto;
         }
 
-        /* --- SECTION & LIST --- */
+        /* --- SISI KONTEN (KANAN/BAWAH) --- */
+        .content-side {
+            width: 100%;
+        }
+
         .section-title {
+            text-align: left;
             font-size: 0.85rem;
             color: #6b7280;
             text-transform: uppercase;
@@ -96,6 +97,7 @@
 
         .list-container {
             margin-bottom: 20px;
+            text-align: left;
         }
 
         .list-item {
@@ -116,7 +118,7 @@
             flex-shrink: 0;
         }
 
-        /* --- MEDALI --- */
+        /* --- MEDALI KOIN --- */
         .medal-badge {
             width: 36px;
             height: 36px;
@@ -173,56 +175,42 @@
         }
 
         /* =======================================================
-           ⚡ SPLIT FULLSCREEN KHUSUS DI LAPTOP / LAYAR LEBAR ⚡
+           ⚡ MODE LANSKAP (KIRI-KANAN) KHUSUS DI LAPTOP / PC ⚡
            ======================================================= */
         @media (min-width: 768px) {
-            body {
-                background-color: #ffffff;
-            }
-            
-            .wrapper {
-                max-width: 1100px;
-                flex-direction: row; /* Kiri-kanan fullscreen */
-                gap: 60px;
+            .card {
+                max-width: 850px; /* Melebar ke samping di laptop */
+                flex-direction: row; /* Aktifkan mode lanskap kiri-kanan */
+                gap: 45px;
                 padding: 40px;
-                height: 100vh;
+                align-items: center;
             }
 
             .profile-side {
                 flex: 1;
-                text-align: left; /* Teks profil rata kiri */
+                text-align: left; /* Profil jadi rata kiri pas lanskap */
                 margin-bottom: 0;
+                border-right: 1px solid #e5e7eb; /* Pembatas vertikal estetik */
+                padding-right: 45px;
             }
 
             .avatar-placeholder {
                 margin: 0 0 20px 0; /* Avatar pindah ke kiri atas */
-                width: 110px;
-                height: 110px;
-                font-size: 2.5rem;
+                width: 100px;
+                height: 100px;
+                font-size: 2.4rem;
             }
 
             h1 {
-                font-size: 2.8rem; /* Nama Arex jadi gede khas Landing Page */
-            }
-
-            .status {
-                font-size: 1rem;
-                margin-bottom: 20px;
-            }
-
-            .bio {
-                margin: 0;
-                font-size: 1.05rem;
-                max-width: 460px;
+                font-size: 2.2rem;
             }
 
             .content-side {
-                flex: 1;
-                max-width: 500px;
+                flex: 1.2; /* Area konten dapet porsi space lebih lebar */
             }
-            
+
             .list-item {
-                padding: 12px 16px;
+                padding: 12px 14px;
                 margin-bottom: 8px;
             }
         }
@@ -230,7 +218,7 @@
 </head>
 <body>
 
-    <div class="wrapper">
+    <div class="card">
         
         <div class="profile-side">
             <div class="avatar-placeholder">A</div>
